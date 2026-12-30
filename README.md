@@ -16,7 +16,7 @@ Most tests of investing AI look backward, where it is easy to look clever. This 
 
 ## The first 30 companies
 
-Scored December 28, 2026, at the December 24 closing prices. To pass, a company needs at least 6 on **every** test.
+Scored December 28, 2026, at the December 24 closing prices. To pass, a company needs at least 6 on **every** test, and Charlie has to be sure enough of its own answer. Tenable reached 6 on every test but missed on that last point.
 
 | Company | Business | News | Next | Price | Total | Passed? |
 |---|---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Scored December 28, 2026, at the December 24 closing prices. To pass, a company 
 | Palo Alto Networks | 8 | 8 | 7 | 4 | **68** | No |
 | Nvidia | 8 | 5 | 6 | 7 | **65** | No |
 | SailPoint | 7 | 8 | 7 | 4 | **65** | No |
-| Tenable | 6 | 8 | 6 | 6 | **65** | Yes |
+| Tenable | 6 | 8 | 6 | 6 | **65** | No |
 | AMD | 8 | 7 | 7 | 3 | **63** | No |
 | Rubrik | 7 | 8 | 6 | 4 | **63** | No |
 | SentinelOne | 6 | 8 | 7 | 4 | **63** | No |
@@ -91,4 +91,4 @@ Found a mistake, or a project we should add? Please open an issue.
 
 *For education, not financial advice. Investing involves risk, and AI can make mistakes.*
 
-**More from us:** [Vibe trading](https://github.com/tradingtransformer/vibe-trading-guide) · [Trading agents](https://github.com/tradingtransformer/trading-agents-guide) · [Value investing agents](https://github.com/tradingtransformer/value-investing-agents) · [Trading benchmark](https://github.com/tradingtransformer/trading-benchmark) · [Our blog](https://www.tradingtransformer.com/blog/)
+**More from us:** [Vibe trading](https://github.com/tradingtransformer/vibe-trading-guide) · [Trading agents](https://github.com/tradingtransformer/trading-agents-guide) · [Value investing agents](https://github.com/tradingtransformer/value-investing-agents) · [Trading benchmark](https://github.com/tradingtransformer/trading-benchmark) · [AI stocks 2027](https://github.com/tradingtransformer/ai-stocks-2027) · [Cybersecurity stocks 2027](https://github.com/tradingtransformer/cybersecurity-stocks-2027) · [Our blog](https://www.tradingtransformer.com/blog/)
